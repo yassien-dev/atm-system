@@ -1,0 +1,17 @@
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+__debug_bin*
+mini-ATM
+atm-system
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
